@@ -1,0 +1,13 @@
+PROJECT MOONLIGHT — versão pronta
+
+COMO ABRIR
+1. Dê dois cliques em index.html.
+2. O jogo abre diretamente no navegador.
+3. Não precisa instalar Node, npm ou nenhum programa.
+
+CONTROLES
+- Clique na tela para avançar.
+- Espaço ou Enter também avançam.
+
+DICA
+Para enviar para outra pessoa, envie a pasta inteira ou o arquivo ZIP sem retirar os arquivos da pasta assets.

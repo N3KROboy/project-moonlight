@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07140f" />
+  <title>Project Moonlight</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="app" class="game" aria-live="polite">
+    <img class="forest" src="assets/forest.png" alt="Floresta mágica à noite" />
+    <div class="moon-glow" aria-hidden="true"></div>
+    <div class="fog fog-a" aria-hidden="true"></div>
+    <div class="fog fog-b" aria-hidden="true"></div>
+    <div id="fireflies" class="fireflies" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
+
+    <section id="start" class="start-card panel-in">
+      <span class="eyebrow">PROJECT MOONLIGHT</span>
+      <h1>Finalmente você chegou...</h1>
+      <p>Uma pequena aventura está esperando por você nesta floresta.</p>
+      <button id="startButton" type="button">✦ Entrar na floresta ✦</button>
+      <small>Use cliques, Espaço ou Enter para continuar.</small>
+    </section>
+
+    <section id="story" class="story hidden" tabindex="0">
+      <div id="button" class="high-button hidden" aria-hidden="true"><span>✦</span></div>
+      <div id="elfWrap" class="elf-wrap">
+        <img id="elf" class="elf" src="assets/poses/pose-05.png" alt="Uma pequena elfa loira" draggable="false" />
+      </div>
+      <div id="heartRain" class="heart-rain" aria-hidden="true"></div>
+      <div id="dialogue" class="dialogue">
+        <div class="speaker">Elfa</div>
+        <p id="dialogueText"></p>
+        <small>Clique para continuar <span>›</span></small>
+      </div>
+      <div id="progress" class="progress" aria-hidden="true"></div>
+    </section>
+
+    <div id="batTransition" class="bat-transition" aria-hidden="true"></div>
+
+    <section id="letterScreen" class="letter-screen hidden">
+      <div class="letter-wrap panel-in">
+        <article class="letter">
+          <span class="seal">♥</span>
+          <h2>Olá Minha Princesa</h2>
+          <p>Gostaria de te desejar o mundo, mas você merece mais que isso, nem preciso dizer que você é muito importante para mim, você me ensinou muito, e me mudou por completo, conquistou meu coraçãozinho no primeiro dia em que nos vimos, não deixo de lado a possibilidade de você ser realmente uma elfa que lançou um feitiço em mim, rs.</p>
+          <p>Você encanta todos com seu jeito meigo, seus olhinhos brilhantes e seu sorriso sincero.</p>
+          <p>Espero que esse dia seja mais que especial pra você, e não importa o que aconteça, eu sempre continuarei tendo um carinho imenso por ti.</p>
+          <p class="ending">Você merece o mundo, te amo… ❤️</p>
+          <button id="drawingButton" type="button">Última surpresa ✦</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="drawingScreen" class="drawing-screen hidden">
+      <figure class="drawing-card panel-in">
+        <img src="assets/desenho-final.jpeg" alt="Desenho feito à mão" />
+        <figcaption>Um pedacinho de mim, feito para você. ♥</figcaption>
+      </figure>
+      <h2 class="final-message">Feliz aniversário, minha princesa.</h2>
+      <button id="restartButton" class="restart" type="button">Recomeçar a aventura</button>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
